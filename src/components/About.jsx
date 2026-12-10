@@ -13,12 +13,12 @@ const cards = [
   {
     icon: <HiAcademicCap size={28} />,
     title: 'Education',
-    text: 'B.Sc Computer Science — strong foundation in algorithms, data structures, and software engineering principles.',
+    text: 'B.Sc Computer Science from Government Arts & Science College, Hosur — strong foundation in algorithms, data structures, and software engineering principles.',
   },
   {
     icon: <HiBriefcase size={28} />,
     title: 'Experience',
-    text: '2+ years as an Associate Developer in the Microsoft 365 & SharePoint ecosystem, after a 6-month Java Full Stack internship.',
+    text: '2+ years as an Associate Developer building enterprise applications, Microsoft 365 solutions and AI-powered features, now also serving as Technical Lead.',
   },
   {
     icon: <HiLightBulb size={28} />,
@@ -53,16 +53,18 @@ export default function About() {
             className="space-y-5 text-slate-600 dark:text-slate-400 leading-relaxed text-base"
           >
             <p>
-              I'm <span className="font-semibold text-slate-800 dark:text-white">Santhosh S</span>, an Associate Developer
-              at Quadrasystems, focused on the Microsoft 365 & SharePoint ecosystem.
-              My journey started with a <strong>6-month Java Full Stack internship</strong> where I built
-              full-stack applications using Spring Boot, Hibernate, and MySQL.
+              I'm <span className="font-semibold text-slate-800 dark:text-white">Santhosh S</span>, an Associate
+              Developer at Quadrasystems, building and supporting enterprise applications, Microsoft 365 solutions
+              and AI-powered features. My journey started with a{' '}
+              <strong>Full Stack Developer internship at KodNest</strong> (Aug 2023 – Mar 2024), where I built the
+              Tune Hub project and contributed to e-commerce websites.
             </p>
             <p>
-              Transitioning into Microsoft technologies, I've spent <strong>2 years</strong> delivering
-              enterprise-grade SPFx web parts, SharePoint portals, and approval workflows. My flagship
-              project—a <strong>Teams Recruiting Application</strong>—integrates Azure OpenAI and Form
-              Recognizer for AI-powered hiring pipelines inside Microsoft Teams.
+              Since joining Quadrasystems in <strong>April 2024</strong>, I've worked across React, Node.js, Python,
+              SQL and Azure — delivering SPFx web parts, SharePoint portals, Teams integrations, and AI features
+              using Azure OpenAI, AI agents, and RAG. Since <strong>April 2026</strong>, I've also been serving as{' '}
+              <strong>Technical Lead</strong> for a developer team, guiding technical approaches, architecture and
+              delivery.
             </p>
             <p>
               I'm passionate about the intersection of <strong>AI and enterprise collaboration</strong>—building
@@ -78,7 +80,7 @@ export default function About() {
           >
             {[
               { value: '2+', label: 'Years Experience' },
-              { value: '3+', label: 'Enterprise Projects' },
+              { value: '3+', label: 'Major Projects' },
               { value: '10+', label: 'Technologies' },
               { value: 'AI', label: 'Azure Integration' },
             ].map(({ value, label }) => (

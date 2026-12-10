@@ -20,11 +20,11 @@ export default function Hero() {
     >
       <div className="max-w-4xl mx-auto text-center">
         {/* Badge */}
-        <motion.div {...fadeUp(0)}>
+        {/* <motion.div {...fadeUp(0)}>
           <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase bg-indigo-100 text-indigo-700 dark:bg-cyan-400/10 dark:text-cyan-400 mb-6">
             Available for opportunities
           </span>
-        </motion.div>
+        </motion.div> */}
 
         {/* Name */}
         <motion.h1
@@ -40,7 +40,7 @@ export default function Hero() {
           {...fadeUp(0.2)}
           className="text-xl md:text-2xl font-medium text-slate-600 dark:text-slate-300 mb-4"
         >
-          Microsoft 365 &amp; SharePoint Developer
+          Technical Lead | Full Stack &amp; GenAI Developer
         </motion.p>
 
         {/* Bio */}
@@ -48,10 +48,10 @@ export default function Hero() {
           {...fadeUp(0.3)}
           className="max-w-2xl mx-auto text-base md:text-lg text-slate-500 dark:text-slate-400 mb-10 leading-relaxed"
         >
-          Associate Developer specializing in <strong className="text-slate-700 dark:text-slate-200">SPFx, React</strong>, and{' '}
-          <strong className="text-slate-700 dark:text-slate-200">Microsoft Teams</strong> integrations. I build intelligent
-          enterprise solutions powered by <strong className="text-slate-700 dark:text-slate-200">Azure AI</strong> and modern
-          web technologies.
+          Associate Developer with 2+ years building enterprise applications, Microsoft 365 solutions and{' '}
+          <strong className="text-slate-700 dark:text-slate-200">AI-powered features</strong>. I work across{' '}
+          <strong className="text-slate-700 dark:text-slate-200">React, Node.js, Python, SQL and Azure</strong>, with
+          hands-on experience in <strong className="text-slate-700 dark:text-slate-200">Azure OpenAI, AI agents and RAG</strong>.
         </motion.p>
 
         {/* CTA Buttons */}
@@ -76,7 +76,7 @@ export default function Hero() {
         {/* Social links */}
         <motion.div {...fadeUp(0.5)} className="flex items-center justify-center gap-5 mb-16">
           <a
-            href="[GitHub]"
+            href="https://github.com/Santhosh348sds"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -85,7 +85,7 @@ export default function Hero() {
             <FaGithub size={24} />
           </a>
           <a
-            href="[LinkedIn]"
+            href="https://www.linkedin.com/in/santhosh348"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"

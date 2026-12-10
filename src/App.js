@@ -22,13 +22,13 @@ function App() {
           <Education />
           <Contact />
         </main>
-        <footer className="py-6 text-center text-sm text-slate-400 dark:text-slate-500 border-t border-slate-100 dark:border-slate-800">
+        {/* <footer className="py-6 text-center text-sm text-slate-400 dark:text-slate-500 border-t border-slate-100 dark:border-slate-800">
           <p>
             Designed &amp; Built by{' '}
             <span className="text-indigo-600 dark:text-cyan-400 font-semibold">Santhosh S</span>
             {' '}&mdash; {new Date().getFullYear()}
           </p>
-        </footer>
+        </footer> */}
       </div>
     </ThemeProvider>
   );

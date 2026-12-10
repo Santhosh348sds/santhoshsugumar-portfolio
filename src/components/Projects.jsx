@@ -4,49 +4,49 @@ import { HiCode, HiStar } from 'react-icons/hi';
 
 const projects = [
   {
-    title: 'Teams Recruiting Application',
+    title: 'People – Employee Management Platform',
     featured: true,
     description:
-      'A complete end-to-end recruiting platform integrated inside Microsoft Teams. Features AI-powered resume parsing via Azure Form Recognizer, intelligent candidate screening through Azure OpenAI, full pipeline management, and a robust REST API backed by SQL stored procedures.',
+      'Independently developed Recruitment, Attendance and Asset Management modules, and contributed to BGV, onboarding and offboarding. Built frontend and backend components with Azure SQL integration, and an external React candidate portal. Integrated Azure OpenAI and Document Intelligence for resume parsing, candidate/JD review and interview analysis, plus a Teams attendance agent.',
     highlights: [
-      'AI resume parsing with Azure Form Recognizer',
-      'GPT-powered candidate screening via Azure OpenAI',
-      'Full recruiting pipeline inside MS Teams',
-      'SQL stored procedures for high-performance data ops',
+      'Recruitment, Attendance & Asset Management modules',
+      'AI resume parsing & interview analysis via Azure OpenAI and Document Intelligence',
+      'Teams attendance agent',
+      'External React candidate portal, Azure SQL, Blob Storage & Key Vault',
     ],
-    tech: ['React', 'Node.js', 'Express.js', 'SQL', 'Azure OpenAI', 'Form Recognizer', 'Teams Toolkit'],
+    tech: ['React', 'Node.js', 'Azure SQL', 'Azure OpenAI', 'Document Intelligence', 'App Services', 'Blob Storage', 'Key Vault'],
     color: 'from-cyan-500 to-indigo-600',
-    github: '[GitHub]',
+    github: 'https://github.com/Santhosh348sds',
   },
   {
-    title: 'SharePoint Approval System',
+    title: 'CRM – Customer & Project Management',
     featured: false,
     description:
-      'Automated document and request approval workflow built with SharePoint Framework. Features dynamic multi-step forms, real-time status tracking, email notifications, and role-based access — eliminating manual paper-based processes.',
+      'Independently developed and maintained a full-stack application using Teams Toolkit, React, Node.js and SQL. Implemented customer and project records, budgets, allocated hours, tickets, employee task tracking, JWT authentication, APIs, and dashboards for project cost and resource utilization.',
     highlights: [
-      'Multi-step dynamic approval forms',
-      'Real-time status tracking dashboard',
-      'Role-based access control',
-      'Automated email notifications',
+      'Customer & project records with budgets and allocated hours',
+      'Ticketing and employee task tracking',
+      'JWT authentication & secure REST APIs',
+      'Dashboards for project cost and resource utilization',
     ],
-    tech: ['SPFx', 'React', 'TypeScript', 'SharePoint Lists', 'SharePoint Libraries'],
+    tech: ['Teams Toolkit', 'React', 'Node.js', 'SQL', 'JWT'],
     color: 'from-indigo-500 to-violet-600',
-    github: '[GitHub]',
+    github: 'https://github.com/Santhosh348sds',
   },
   {
-    title: 'SharePoint Intranet Portal',
+    title: 'SharePoint Solutions',
     featured: false,
     description:
-      'Company-wide intranet portal for internal communication and resource management. Built as a modern SPFx solution replacing legacy SharePoint pages with a responsive, React-based interface for news, announcements, and document management.',
+      'Developed approval management, document management, car reservation and department-specific apps using SPFx for approximately 4 customer applications. Handled SharePoint Lists/Libraries, permissions, REST API integrations and deployment; connected Node.js backends and Azure SQL for larger applications.',
     highlights: [
-      'Company news and announcements hub',
-      'Document management with SP Libraries',
-      'Responsive SPFx web parts',
-      'Integrated search and navigation',
+      'Approval management & document management apps',
+      'Car reservation and department-specific solutions',
+      'SharePoint Lists/Libraries, permissions & REST API integrations',
+      'Node.js backends and Azure SQL for larger applications',
     ],
-    tech: ['SPFx', 'React', 'TypeScript', 'SharePoint Online', 'SP Lists'],
+    tech: ['SPFx', 'React', 'TypeScript', 'SharePoint Online', 'Node.js', 'Azure SQL'],
     color: 'from-violet-500 to-pink-600',
-    github: '[GitHub]',
+    github: 'https://github.com/Santhosh348sds',
   },
 ];
 

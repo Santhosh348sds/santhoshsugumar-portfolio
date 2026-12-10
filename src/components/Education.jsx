@@ -1,6 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { HiAcademicCap } from 'react-icons/hi';
+import { HiAcademicCap, HiBadgeCheck, HiUserGroup } from 'react-icons/hi';
+
+const certifications = [
+  'Java Full Stack Internship — KodNest (Aug 2023 – Mar 2024)',
+  'Python — GUVI',
+  'AI for India 2.0 — GUVI',
+  'Responsive Web Design — freeCodeCamp',
+  'CCA-F',
+];
 
 export default function Education() {
   return (
@@ -45,7 +53,7 @@ export default function Education() {
                 B.Sc Computer Science
               </h3>
               <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">
-                [University Name] &mdash; Graduated 2022
+                Government Arts &amp; Science College, Hosur &mdash; Graduated 2023
               </p>
 
               <div className="flex flex-wrap gap-2 mt-3">
@@ -70,19 +78,54 @@ export default function Education() {
           </div>
         </motion.div>
 
-        {/* Certifications placeholder */}
+        {/* Certifications */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-8 rounded-2xl border border-dashed border-slate-300 dark:border-slate-600 p-6 text-center"
+          className="mt-8 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-8"
         >
-          <p className="text-sm text-slate-400 dark:text-slate-500">
-            Certifications &amp; courses will be added here &mdash;{' '}
-            <span className="text-indigo-500 dark:text-cyan-500 font-medium">
-              Azure, Microsoft 365, etc.
-            </span>
+          <div className="flex items-center gap-3 mb-5">
+            <div className="w-10 h-10 rounded-xl bg-indigo-600 dark:bg-cyan-500 flex items-center justify-center text-white flex-shrink-0">
+              <HiBadgeCheck size={20} />
+            </div>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+              Training &amp; Certifications
+            </h3>
+          </div>
+          <ul className="grid sm:grid-cols-2 gap-2.5">
+            {certifications.map((cert) => (
+              <li
+                key={cert}
+                className="flex items-start gap-2 text-sm text-slate-600 dark:text-slate-300"
+              >
+                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-indigo-500 dark:bg-cyan-400 flex-shrink-0" />
+                {cert}
+              </li>
+            ))}
+          </ul>
+        </motion.div>
+
+        {/* Hackathons */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-8 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-8"
+        >
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-10 h-10 rounded-xl bg-indigo-600 dark:bg-cyan-500 flex items-center justify-center text-white flex-shrink-0">
+              <HiUserGroup size={20} />
+            </div>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">Hackathons</h3>
+          </div>
+          <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Participated as a team member in the Microsoft 365 &amp; Power Platform Community SharePoint
+            Hackathons (2025 and 2026); contributed to <strong>IntelliLegal</strong> (a React portal for
+            external users and an SPFx app for internal users) and the SharePoint Virtual Experience.
+            Received a participation badge.
           </p>
         </motion.div>
       </div>

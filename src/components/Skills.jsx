@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import {
   SiReact, SiTypescript, SiJavascript, SiHtml5, SiCss,
-  SiNodedotjs, SiExpress, SiSpringboot, SiMysql,
+  SiNodedotjs, SiExpress, SiPython, SiFastapi, SiPostman, SiGit, SiGithub,
 } from 'react-icons/si';
-import { FaJava, FaShareAlt, FaMicrosoft, FaDatabase, FaBrain, FaCloud } from 'react-icons/fa';
+import { FaShareAlt, FaMicrosoft, FaDatabase, FaBrain, FaCloud, FaLock, FaRobot } from 'react-icons/fa';
 
 const categories = [
   {
@@ -13,23 +13,22 @@ const categories = [
     accent: 'text-indigo-600 dark:text-indigo-400',
     skills: [
       { name: 'React', icon: <SiReact /> },
-      { name: 'TypeScript', icon: <SiTypescript /> },
       { name: 'JavaScript', icon: <SiJavascript /> },
+      { name: 'TypeScript', icon: <SiTypescript /> },
       { name: 'HTML5', icon: <SiHtml5 /> },
       { name: 'CSS3', icon: <SiCss /> },
       { name: 'SPFx', icon: <FaShareAlt /> },
     ],
   },
   {
-    label: 'Backend',
+    label: 'Backend & APIs',
     color: 'bg-emerald-50 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-700',
     accent: 'text-emerald-600 dark:text-emerald-400',
     skills: [
       { name: 'Node.js', icon: <SiNodedotjs /> },
       { name: 'Express.js', icon: <SiExpress /> },
-      { name: 'Java', icon: <FaJava /> },
-      { name: 'Spring Boot', icon: <SiSpringboot /> },
-      { name: 'Hibernate', icon: <FaDatabase /> },
+      { name: 'Python', icon: <SiPython /> },
+      { name: 'FastAPI', icon: <SiFastapi /> },
       { name: 'REST APIs', icon: <FaDatabase /> },
     ],
   },
@@ -39,20 +38,27 @@ const categories = [
     accent: 'text-blue-600 dark:text-blue-400',
     skills: [
       { name: 'SharePoint Online', icon: <FaShareAlt /> },
-      { name: 'SPFx', icon: <FaMicrosoft /> },
-      { name: 'SP Lists & Libraries', icon: <FaMicrosoft /> },
-      { name: 'MS Teams Toolkit', icon: <FaMicrosoft /> },
-      { name: 'Teams Tab Framework', icon: <FaMicrosoft /> },
+      { name: 'Teams Toolkit', icon: <FaMicrosoft /> },
+      { name: 'Microsoft Graph API', icon: <FaMicrosoft /> },
+      { name: 'SharePoint REST API', icon: <FaMicrosoft /> },
+      { name: 'Lists, Libraries & Permissions', icon: <FaMicrosoft /> },
+      { name: 'App Registrations', icon: <FaMicrosoft /> },
     ],
   },
   {
-    label: 'AI & Cloud',
+    label: 'AI & Azure',
     color: 'bg-cyan-50 dark:bg-cyan-900/20 border-cyan-200 dark:border-cyan-700',
     accent: 'text-cyan-600 dark:text-cyan-400',
     skills: [
       { name: 'Azure OpenAI', icon: <FaCloud /> },
-      { name: 'Azure Form Recognizer', icon: <FaBrain /> },
-      { name: 'Azure Cloud', icon: <FaCloud /> },
+      { name: 'AI Agents', icon: <FaRobot /> },
+      { name: 'RAG', icon: <FaBrain /> },
+      { name: 'Function/Tool Calling', icon: <FaRobot /> },
+      { name: 'AI Document Intelligence', icon: <FaBrain /> },
+      { name: 'App Services & Functions', icon: <FaCloud /> },
+      { name: 'Blob Storage', icon: <FaCloud /> },
+      { name: 'Key Vault', icon: <FaLock /> },
+      { name: 'Managed Identity', icon: <FaLock /> },
     ],
   },
   {
@@ -60,9 +66,24 @@ const categories = [
     color: 'bg-orange-50 dark:bg-orange-900/20 border-orange-200 dark:border-orange-700',
     accent: 'text-orange-600 dark:text-orange-400',
     skills: [
-      { name: 'SQL & Stored Procs', icon: <FaDatabase /> },
-      { name: 'MySQL', icon: <SiMysql /> },
-      { name: 'SharePoint Lists', icon: <FaShareAlt /> },
+      { name: 'SQL Server', icon: <FaDatabase /> },
+      { name: 'Azure SQL', icon: <FaDatabase /> },
+      { name: 'Stored Procedures', icon: <FaDatabase /> },
+    ],
+  },
+  {
+    label: 'Security & Tools',
+    color: 'bg-rose-50 dark:bg-rose-900/20 border-rose-200 dark:border-rose-700',
+    accent: 'text-rose-600 dark:text-rose-400',
+    skills: [
+      { name: 'OAuth 2.0', icon: <FaLock /> },
+      { name: 'JWT', icon: <FaLock /> },
+      { name: 'Microsoft Entra ID', icon: <FaMicrosoft /> },
+      { name: 'Google reCAPTCHA', icon: <FaLock /> },
+      { name: 'Git', icon: <SiGit /> },
+      { name: 'GitHub', icon: <SiGithub /> },
+      { name: 'Azure DevOps', icon: <FaCloud /> },
+      { name: 'Postman', icon: <SiPostman /> },
     ],
   },
 ];
@@ -89,7 +110,7 @@ export default function Skills() {
           </h2>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
           {categories.map(({ label, color, accent, skills }, i) => (
             <motion.div
               key={label}
